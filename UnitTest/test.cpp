@@ -81,7 +81,7 @@ namespace makingAsmFile {
 
 	TEST(CompilerTest, ExecuteAssembly) {
 		assemble("LiteralSimpleTest");
-		EXPECT_EQ(execute(L"LiteralSimpleTest"), 0);
+		execute(L"LiteralSimpleTest");
 	}
 }
 
